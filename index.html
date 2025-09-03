@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./assessts/logo.png">
+    <title>Spotify - Web Player Music for everyone</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main">
+        <div class="sidebar">
+            <div class="nav">
+                <div class="nav-option" style="opacity: 1;">
+                    <i class="fa-solid fa-house"></i>
+                    <a href="#" >Home</a>
+                </div>
+                <div class="nav-option">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <a href="#" >Search</a>
+                </div>
+            </div>
+            <div class="library">
+                <div class="options">
+                        <div class="lib-option">
+                            <img src="./assessts/library_icon.png">
+                            <a href="#">Your library</a>
+                        </div>
+                        <div class="icon">
+                            <i class="fa-solid fa-plus"></i>
+                        </div>
+                </div>
+                <div class="boxes">
+                    <p class="p1">Create Your first Playlist</p>
+                    <p class="p2">it's easy, we'll help you</p>
+                    <button type="submit">Create Playlist</button>
+                </div>
+                <div class="boxes">
+                    <p class="p1">Let's find some podcasts to follow</p>
+                    <p class="p2">we'll keep you updated on new episodes</p>
+                    <button type="submit">Browes podcasts</button>
+                </div>
+            </div>
+        </div>
+        <div class="main-content">
+            <div class="sticky-nav">
+                <div class="icons">
+                    <img src="./assessts/backward_icon.png" alt="">
+                    <img src="./assessts/forward_icon.png" class="hide">
+                </div>
+                <div class="user">
+                    <button type="submit" class="user1 hide">Explore Premium</button>
+                    <button type="submit" class="dark-button user1 "><i class="fa-regular fa-circle-down" style="padding-right: 7px;"></i>Install App</button>
+                    <i class="fa-regular fa-user user1"></i>
+                </div>
+            </div>
+
+            <h2>Recently played</h2>
+            <div class="main-container">
+                <div class="card">
+                    <img src="./assessts/card1img.jpeg" alt="">
+                    <p class="p-tittle">Top 50-Global</p>
+                    <p class="p-info">Your daily update of the most played tracks right...</p>
+                </div>
+            </div>
+            <h2>Trending now near you</h2>
+            <div class="main-container">
+                <div class="card">
+                    <img src="./assessts/card2img.jpeg" alt="">
+                    <p class="p-tittle">Bollywood Mush</p>
+                    <p class="p-info">By Spotify</p>
+                </div>
+                <div class="card">
+                    <img src="./assessts/card3img.jpeg" alt="">
+                    <p class="p-tittle">Sad songs hits</p>
+                    <p class="p-info">by Arjit</p>
+                </div>
+                <div class="card">
+                    <img src="./assessts/card4img.jpeg" alt="">
+                    <p class="p-tittle">South songs</p>
+                    <p class="p-info">by Iyer</p>
+                </div>
+                <div class="card">
+                    <img src="./assessts/card5img.jpeg" alt="">
+                    <p class="p-tittle">Top 50-Global</p>
+                    <p class="p-info">Your daily update of the most played tracks right...</p>
+                </div>
+                <div class="card">
+                    <img src="./assessts/card1img.jpeg" alt="">
+                    <p class="p-tittle">Top 50-Global</p>
+                    <p class="p-info">Your daily update of the most played tracks right...</p>
+                </div>
+            </div>
+            <h2>Featured Charts</h2>
+            <div class="main-container">
+                <div class="card">
+                    <img src="./assessts/card1img.jpeg" alt="">
+                    <p class="p-tittle">Top 50-Global</p>
+                    <p class="p-info">Your daily update of the most played tracks right...</p>
+                </div>
+                <div class="card">
+                    <img src="./assessts/card5img.jpeg" alt="">
+                    <p class="p-tittle">Top Globally Songs</p>
+                    <p class="p-info">best songs from all over world</p>
+                </div>
+                <div class="card">
+                    <img src="./assessts/card6img.jpeg" alt="">
+                    <p class="p-tittle">Top Indian Songs</p>
+                    <p class="p-info">best songs from India</p>
+                </div>
+            </div>
+            <div class="footer">
+                <div class="line"></div>
+            </div>
+        </div>
+        <div class="music-player">
+            <div class="album">
+                <div class="song-img">
+                    <img src="./assessts/song-img.jpg" alt="">
+                </div>
+
+                <Span class="song-tittle">Shayad</Span>
+                <span class="song-singer">Arjit Singh</span>
+                <i class="fa-regular fa-heart like" ></i>
+
+            </div>
+            <div class="playback">
+                <div class="player-icon">
+                    <img src="./assessts/player_icon1.png" alt="" class="player-icon-control">
+                    <img src="./assessts/player_icon2.png" alt="" class="player-icon-control">
+                    <img src="./assessts/player_icon3.png" alt="" class="player-icon-control" style="opacity: 1;height: 2rem;width: 2rem;">
+                    <img src="./assessts/player_icon4.png" alt="" class="player-icon-control">
+                    <img src="./assessts/player_icon5.png" alt="" class="player-icon-control">
+                </div>
+                <div class="player-bar">
+                    <span>0:00</span>
+                    <input type="range" min="0" max="100" class="player-bar-control">
+                    <span>3:00</span>
+                </div>
+            </div>
+            <div class="m-options"></div>
+        </div>
+    </div>
+</body>
+</html>
